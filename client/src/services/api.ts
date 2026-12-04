@@ -2,8 +2,7 @@ import axios from "axios";
 import type { AxiosResponse } from "axios";
 import type { ApiResponse } from "../types/api";
 
-const baseURL = `${import.meta.env.VITE_API_URL ?? "http://localhost:5001"}/api`;
-
+const baseURL = `${import.meta.env.VITE_API_URL ?? "https://ai-se-project-workspacehub-rho.vercel.app"}/api`;
 export const api = axios.create({
   baseURL,
 });
