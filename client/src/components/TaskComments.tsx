@@ -136,7 +136,7 @@ export const TaskComments = ({ taskId, users, commentCount }: TaskCommentsProps)
       >
         {isExpanded
           ? "Hide Comments"
-          : `Show Comments (${comments.length})`}
+          : `Show Comments (${commentCount})`}
       </button>
       {isExpanded ? (
         <section className="mt-4 basis-full space-y-4 rounded-2xl border border-slate-200 p-4">
