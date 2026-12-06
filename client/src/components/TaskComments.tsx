@@ -7,9 +7,10 @@ import { canManageComment } from "../utils/permissions";
 interface TaskCommentsProps {
   taskId: string;
   users: User[];
+  commentCount?: number; // Optional property to hold the count of comments for the task
 }
 
-export const TaskComments = ({ taskId, users }: TaskCommentsProps) => {
+export const TaskComments = ({ taskId, users, commentCount }: TaskCommentsProps) => {
   const { user } = useAuth();
   const [isExpanded, setIsExpanded] = useState(false);
   const [comments, setComments] = useState<Comment[]>([]);

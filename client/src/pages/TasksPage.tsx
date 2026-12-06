@@ -7,6 +7,7 @@ import { taskService } from "../services/taskService";
 import { userService } from "../services/userService";
 import type { Project, Task, User } from "../types/models";
 import { formatDateInput } from "../utils/date";
+import { TaskComments } from "../components/TaskComments";
 import {
   canDeleteResources,
   canEditTask,
@@ -450,7 +451,12 @@ export const TasksPage = () => {
                         >
                           Delete
                         </button>
-                      ) : null}
+                      ): null}
+                        <TaskComments
+                          commentCount={task.commentCount ?? 0}
+                          taskId={task._id}
+                          users={users}
+                        />
                     </div>
                   </article>
                 </li>

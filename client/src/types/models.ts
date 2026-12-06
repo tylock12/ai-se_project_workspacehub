@@ -60,6 +60,7 @@ export interface Task {
   dueDate: string | null;
   createdAt: string;
   updatedAt: string;
+  commentCount?: number; // Optional property to hold the count of comments for the task
 }
 
 export type TaskCreatePayload = Pick<
